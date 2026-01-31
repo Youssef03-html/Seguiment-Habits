@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seguiment d'hàbits</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Seguiment d'hàbits</h1>
+
+    <form id="form-habit">
+      <input id="input-habit" type="text" placeholder="Afegeix un hàbit (p. ex. 'Fer esport')" required />
+      <button type="submit">Afegir</button>
+    </form>
+
+    <div id="summary" class="summary">
+      <span id="count-completed">Hàbits completats avui: 0</span>
+    </div>
+
+    <ul id="lista-habits"></ul>
+
+    <p class="info">Marca l'hàbit si l'has completat avui. Dades guardades a Firebase Firestore.</p>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
